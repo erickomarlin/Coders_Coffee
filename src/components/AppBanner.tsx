@@ -12,9 +12,7 @@ const BannerStyle = {
   width: "100%",
 };
 
-type Props = {};
-
-const AppBanner = (props: Props) => {
+const AppBanner = () => {
   return (
     <div className="my-14">
       <div
